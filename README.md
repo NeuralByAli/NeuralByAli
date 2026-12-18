@@ -10,8 +10,20 @@ I'm an MSc Data Science student at the University of Leicester with a B.Tech in 
 
 - 🎓 **MSc Data Science** — University of Leicester, UK
 - 🤖 **B.Tech CSE (Artificial Intelligence)** — KL University, India
-- 📜 **TensorFlow certification**
 - 🎯 Interested in graduate opportunities in data science and analytics
+
+## Certifications and professional development
+
+| Area | Credentials and learning |
+| --- | --- |
+| Artificial intelligence | TensorFlow certification |
+| Robotic process automation | Automation Anywhere Essentials Automation (2024); Automation 360 Essentials RPA Professional |
+| Enterprise technology | Red Hat Enterprise certification (announced on LinkedIn) |
+| Programming and algorithms | LinkedIn Learning courses in Python performance, dynamic programming, discrete mathematics, and Python data structures and algorithms |
+
+## Technical writing
+
+- **Multilayer perceptron: Back propagation** — LinkedIn article, October 2023. An introduction to perceptrons and backpropagation in neural networks.
 
 ## Technical toolkit
 
@@ -36,6 +48,11 @@ I'm an MSc Data Science student at the University of Leicester with a B.Tech in 
 - **Predictive modelling:** Investigating Seoul bike demand forecasting and model robustness.
 
 I'm building this portfolio to share documented, reproducible projects that demonstrate how I approach data problems, from exploration to evaluation.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/syed-ali-368151243)
+- [Kaggle](https://www.kaggle.com/syedali11)
 
 ---
 
