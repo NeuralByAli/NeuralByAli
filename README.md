@@ -12,6 +12,13 @@ I'm an MSc Data Science student at the University of Leicester with a B.Tech in 
 - 🤖 **B.Tech CSE (Artificial Intelligence)** — KL University, India
 - 🎯 Interested in graduate opportunities in data science and analytics
 
+## Selected portfolio projects
+
+| Project | Methods and what to explore |
+| --- | --- |
+| [APEX Driving Lab](https://github.com/NeuralByAli/APEX-DRIVING-LAB) | Python neuroevolution simulator with a browser dashboard. Compare first-generation and final drivers on six held-out track scenarios, then replay individual trials. Start with the [local setup guide](https://github.com/NeuralByAli/APEX-DRIVING-LAB#run-locally). |
+| [Kepler Exoplanet Finder](https://github.com/NeuralByAli/KEPLER-EXOPLANET-FINDER) | PyTorch 1D CNN and a transit-depth baseline for vetting archived Kepler observations. The [mission-control dashboard](https://github.com/NeuralByAli/KEPLER-EXOPLANET-FINDER#mission-control) visualises orbital phase, brightness curves and network filter responses. The small pilot evaluation does not establish a new planet discovery. |
+
 ## Certifications and professional development
 
 | Area | Credentials and learning |
